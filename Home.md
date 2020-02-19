@@ -3,9 +3,9 @@
 Pulsar Buddy is a small clock unit for the SOMA Lab's Pulsar-23 synth. It is also useful with other
 modular synths.
 
-It enables performance in arbitrary meters and polyrhythms. [Features](../Features) -- [Specs](../Specs)
+It enables performance in arbitrary meters and polyrhythms. [Features](https://github.com/mzero/pulsar-buddy/wiki/Features) -- [Specs](https://github.com/mzero/pulsar-buddy/wiki/Specs)
 
-Pulsar Buddy is both open source and open hardware. [Info on Builds](../Builds)
+Pulsar Buddy is both open source and open hardware. [Info on Builds](https://github.com/mzero/pulsar-buddy/wiki/Builds)
 
 [[https://github.com/mzero/pulsar-buddy/blob/master/wiki-images/rev%20B%20build.jpg|alt=rev. B build]]
 [[https://github.com/mzero/pulsar-buddy/blob/master/wiki-images/rev%20B%20board.jpg|alt=rev. B board]]
