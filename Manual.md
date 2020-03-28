@@ -130,7 +130,7 @@ The Pulsar Buddy has four memory slots, each holding Sequence and Tuplet setting
 
 Selecting the Memory field will then let you scroll between the four memories. In this mode, the display will show you the contents of the selected memory - but it won't be playing. If you want to selected it, you must click the knob. If you don't, just pause, and the selection will time out.
 
-When you select a memory, it is queued and changes on the next measure boundary, so everything stays in sync. You'll see the "queued" markes, triangles, that indicated a pending change:
+When you select a memory, it is queued and changes on the next measure boundary, so everything stays in sync. You'll see the "queued" markes, small triangles along the top, that indicated a pending change:
 
 [[https://github.com/mzero/pulsar-buddy/blob/master/wiki-images/screenshots/pending-change.png]]
 
@@ -138,4 +138,42 @@ You'll also see those if you change any of the Sequence or Tuplet settings.
 
 ## Saving
 
+When you change the Sequence or Tuplet settings, it only affects what is currently playing. If you want to store those settings in a memory, you need to do so explicitly.
 
+To save, scroll to the Memory section, and "long-click":
+
+[[https://github.com/mzero/pulsar-buddy/blob/master/wiki-images/screenshots/memory-save.png]]
+
+Only one dot will display. You can scroll to pick which memory to save it in, and then click. As always, if you just pause, it'll all time out and cancel.
+
+## Persistence
+
+The current settings - Sync, Sequence, and Tuplet are always persisted so that if you turn off the Pulsar Buddy, it'll come right back when you turn it back on.
+
+# Configuration
+
+You probably won't ever need these configuration options, and certainly never while you're playing. But, there are some tunable options. Note: These are likely to change from build to build.
+
+To get the configuration screen, hold the knob down while you power on the unit, until you see:
+
+[[https://github.com/mzero/pulsar-buddy/blob/master/wiki-images/screenshots/configuration.png]]
+
+The knob will scroll around the various options. Clicking the knob while on an option toggles it on or off.
+
+* Line 1
+  * `←` - saves the configuration changes and restarts
+
+* Line 2 - Options
+  * `extBPM` - extended BPM sync range: Normally Pulsar Buddy will sync only in the range 30 to 300 BPM. Enabling this (`+`) will allow it to track from 10 to 900 BPM. Downside is that Pulsar Buddy will generally not ever be "confused", alerting you to a bad setting. The clock tracking jitters more outside the default range, not that you're likely to be able to hear it.
+
+* Line 3 - Screen
+  * `dim` - causes the screen to always be dimmer, rather than turning bright as you use it
+  * `saver` - enables the screen saver. If you disable it (`-`), don't leave the Pulsar Buddy on 24 hours a day - the OLED will eventually grow dimmer over a few thousand hours of continuous display.
+
+* Line 4 - Debugging - **Leave these off (`-`), unless you are working on the code.**
+  * `wait` - wait for the serial line, over USB, to the Arduino IDE, while starting. This ensures you see all the debugging messages. If you turn this on, it won't fully start unless you have the USB connected to a computer and the IDE is running.
+  * `f` - write messages about Flash message
+  * `t` - write messages about timers
+  * `p` - plot the clock state variables, using the IDE's plot ability
+
+If you make changes, be sure to click on `←` on line 1 to save and restart. If you want to abandon your changes, just power cycle the unit.
