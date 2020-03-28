@@ -156,7 +156,7 @@ You probably won't ever need these configuration options, and certainly never wh
 
 To get the configuration screen, hold the knob down while you power on the unit, until you see:
 
-[[https://github.com/mzero/pulsar-buddy/blob/master/wiki-images/screenshots/configuration.png]]
+<img src="https://github.com/mzero/pulsar-buddy/blob/master/wiki-images/screenshots/configuration.png" width="280"> _— 2x, cause the text is small_
 
 The knob will scroll around the various options. Clicking the knob while on an option toggles it on or off.
 
