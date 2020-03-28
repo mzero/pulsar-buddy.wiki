@@ -88,4 +88,54 @@ If sync isn't happening, you'll see one of values in the Sync field:
 
  * [[https://github.com/mzero/pulsar-buddy/blob/master/wiki-images/screenshots/confused.png]] **Confused:** The incoming clock is much faster or slower than makes sense for the Sync type. Like getting 100 clock per second when the Sync is supposed to be eight notes. That would be 3,000BPM - which isn't likely!
 
+# Sequence
+
+The Sequence area sets up the length of a looped sequence. It outputs two triggers:
+  * "M" measure - at the start of each measure
+  * "S" sequence - at the start of each loop of the sequence
+
+The Sequence is set with these fields:
+
+[[https://github.com/mzero/pulsar-buddy/blob/master/wiki-images/screenshots/select-measure.png]] - The number of measures in the sequence
+
+[[https://github.com/mzero/pulsar-buddy/blob/master/wiki-images/screenshots/select-count.png]] - The number of beats in a measure
+
+[[https://github.com/mzero/pulsar-buddy/blob/master/wiki-images/screenshots/select-beat.png]] - The note value of a beat
+
+[[https://github.com/mzero/pulsar-buddy/blob/master/wiki-images/screenshots/select-meter.png]] - This compound selection will let you choose from common meters easily: 4/4 - 3/4 - 2/4 - 6/8 - 12/16 - 16/16
+
+On the Pulsar-23, you can connect the "S" output to the "LRST" input, which will make the Loop Recorders cycle at the meter and measures set on the Pulsar Buddy. This is the _raison d'etre_ of the Pulsar Buddy! Be warned: The Pulsar-23's Loop Recorder is maximally only 128 Pulsar-23 clocks (or 4 measures of 4/4). If you set the Pulsar Buddy sequence to be longer than that... well, things will be interesting!
+
+# Tuplet
+
+The tuplet section controls the other two outputs:
+ * "B" beat - once for each base beat
+ * "T" tuplet - once for each tuplet beat
+
+The Tuplet is set with these fields:
+
+[[https://github.com/mzero/pulsar-buddy/blob/master/wiki-images/screenshots/select-tuplet-note.png]] - The base beat
+
+[[https://github.com/mzero/pulsar-buddy/blob/master/wiki-images/screenshots/select-tuplet-basis.png]] - The number of base beats in the group
+
+[[https://github.com/mzero/pulsar-buddy/blob/master/wiki-images/screenshots/select-tuplet-division.png]] - The number of tuplet notes the group is divided into
+
+[[https://github.com/mzero/pulsar-buddy/blob/master/wiki-images/screenshots/select-tuplet.png]] - This compound selection will let you select common tuplets easily: 3:2 - 2:3 - 4:3 - 5:4 - 7:4 - 7:6
+
+# Memory
+
+The Pulsar Buddy has four memory slots, each holding Sequence and Tuplet settings.
+
+[[https://github.com/mzero/pulsar-buddy/blob/master/wiki-images/screenshots/memory-load.png]]
+
+Selecting the Memory field will then let you scroll between the four memories. In this mode, the display will show you the contents of the selected memory - but it won't be playing. If you want to selected it, you must click the knob. If you don't, just pause, and the selection will time out.
+
+When you select a memory, it is queued and changes on the next measure boundary, so everything stays in sync. You'll see the "queued" markes, triangles, that indicated a pending change:
+
+[[https://github.com/mzero/pulsar-buddy/blob/master/wiki-images/screenshots/pending-change.png]]
+
+You'll also see those if you change any of the Sequence or Tuplet settings.
+
+## Saving
+
 
