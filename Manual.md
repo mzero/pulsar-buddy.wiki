@@ -4,21 +4,21 @@ _This manual documents version 103 of the software._
 
 ## Power
 
-The unit always requires the 12V supply to work. Unlike many similar Arduino units, this one will not power via USB.
+Pulsar Buddy always requires the 12V supply to work. Unlike many similar Arduino units, this one will not power via USB.
 
-The 12V supply is a standard 5.5x2.1mm barrel jack, center positive (+). It draws 60mA, max. You can use and compatible wall converter, or a "Y" cable to split power off another device that is is 12V, center +.
+The 12V supply is a standard 5.5x2.1mm barrel jack, center positive (+). It draws 60mA, max. You can use any compatible wall converter, or a "Y" cable to split power off another device that is is 12V, center +.
 
 ## Ground
 
-Since the control connections are all single wire, the unit must share signal ground with the other synth. If you are using a "Y" power splitter so that the unit and the synth share a power supply - you should be good. Otherwise, use the black banana jack to connect the unit's ground to some ground connection on the synth.
+Since the control connections are all single wire, you must share signal ground with the other synth. If you are using a "Y" power splitter so that the unit and the synth share a power supply - you should be good. Otherwise, use the black banana jack to connect the unit's ground to some ground connection on the synth.
 
 ## Signals
 
-All signals are presented as both pins for alligator clips, or banana jacks. You can use both at the same time if you want. The connections are all protected against mis-plugging so long as things stay in the ±15V range.
+All signals are presented as both pins for alligator clips, and banana jacks. You can use both at the same time if you want. The connections are all protected against mis-plugging so long as things stay in the ±15V range.
 
-The two pins on the short short edge, and the two red banana jacks on the back are inputs. They are labeled "C" clock and "O" other.
+The two pins on the short edge, and the two red banana jacks on the back are trigger inputs. They are labeled "C" clock and "O" other. A rising voltage over about 2.5V is considered a trigger.
 
-The other four pins and jacks are the outputs. They are labeled "T" tuplet, "B" beat, "M" measure, and "S" sequence.
+The other four pins and jacks are trigger outputs. They are labeled "T" tuplet, "B" beat, "M" measure, and "S" sequence. They trigger with a rising voltage of almost 10V.
 
 ## LEDs
 
@@ -32,8 +32,8 @@ The four LEDs correspond to the four outputs. If you don't like blinking lights,
 
 The four sections of the display are:
 
-* **Sync:** shows current BPM or synchronization status
-* **Sequence:** number measures and meter of the sequence
+* **Sync:** current BPM or synchronization status
+* **Sequence:** number of measures and meter of the sequence
 * **Tuplet:** tuplet ratio and note value
 * **Memory:** four memory slots
 
@@ -42,6 +42,8 @@ The four sections of the display are:
 Turning the knob left and right will select a field of the display. Clicking the knob then lets you change the value by turning. Click again to set the value.  If you just pause, it'll all timeout and deselect.
 
 Some operations require a "long" click - press for about 1.5 seconds, the display will change to let you know it was long enough, then let up. Now you can adjust a secondary parameter for the field.
+
+Note: You never have to turn the knob while it is depressed.
 
 ## Screen
 
@@ -59,11 +61,12 @@ Now you can use the knob to pick a sync value:
   * [[https://github.com/mzero/pulsar-buddy/blob/master/wiki-images/screenshots/sync-1-16.png]] - sixteenth notes
   * [[https://github.com/mzero/pulsar-buddy/blob/master/wiki-images/screenshots/sync-1-32.png]] - thirty-second notes
 
-When using this with the Pulsar-23, these correspond to the Pulsar-23's pins labeled "4", "8", "16", and "CLK" respectively. Using "CLK" means the Pulsar Buddy will respond to clock changes a little faster, but the rest of the Pulsar-23's clock dividers will be out of sync. Using "4" means that the "16", "8", and "4" clock divider pins will be in sync w/the Pulsar Buddy.
+When using PB with the Pulsar-23, these correspond to the Pulsar-23's pins labeled "4", "8", "16", and "CLK" respectively. Using "CLK" means the Pulsar Buddy will respond to clock changes a little faster, but the rest of the Pulsar-23's clock dividers may be out of phase. Using "4" means that the "16", "8", and "4" clock divider pins will be in phase w/the Pulsar Buddy. _[I have ideas to fix this in the future...]_
+
 
 ## DIN Sync
 
-Puslar Buddy also supports [DIN sync](https://en.wikipedia.org/wiki/DIN_sync). Besure to connect ground on the DIN connector (pin 2 or the shield) to the unit's ground, and the clock (pin 3) to "C".
+Puslar Buddy also supports [DIN sync](https://en.wikipedia.org/wiki/DIN_sync). Besure to connect ground on the DIN connector (DIN pin 2 or the shield) to the ground jack, and the clock (DIN pin 3) to the "C" input.
 
 Then long-click on the sync field, and choose:
 
@@ -72,7 +75,7 @@ Then long-click on the sync field, and choose:
 
 ## Internal Sync
 
-The unit can also ignore "C" and generate it's own BPM. Choose:
+Pulsar Buddy can also ignore "C" and generate it's own BPM. Choose:
 
   * [[https://github.com/mzero/pulsar-buddy/blob/master/wiki-images/screenshots/sync-metronome.png]] - Internal sync
 
@@ -80,13 +83,13 @@ When internally sync'd, scrolling to the Sync field, and clicking just once allo
 
 ## Sync Status
 
-If everything is sync'd and good, the Sync field shows the current BPM. When the BPM is not a perfect integer, it is annoying to see the occasional jump in the BPM on screen, so **the value displayed is filtered to be stable**. The internal clock tracker is following the sync signal more tightly.
+If everything is sync'd and good, the Sync field shows the current BPM. When the BPM is not a perfect integer, it is annoying to see the occasional jump in the BPM on screen, so **the value displayed is filtered to be stable**. The internal clock tracker is following the sync signal more tightly. _Listen with your ears, not your eyes!_
 
-If sync isn't happening, you'll see one of values in the Sync field:
+If sync isn't happening, you'll see one these in the Sync field:
 
- * [[https://github.com/mzero/pulsar-buddy/blob/master/wiki-images/screenshots/idle.png]] **Stopped:** The incoming clock seems to have stopped entirely.
+ * [[https://github.com/mzero/pulsar-buddy/blob/master/wiki-images/screenshots/idle.png]] **Paused:** The incoming clocks seem to have stopped.
 
- * [[https://github.com/mzero/pulsar-buddy/blob/master/wiki-images/screenshots/confused.png]] **Confused:** The incoming clock is much faster or slower than makes sense for the Sync type. Like getting 100 clock per second when the Sync is supposed to be eight notes. That would be 3,000BPM - which isn't likely!
+ * [[https://github.com/mzero/pulsar-buddy/blob/master/wiki-images/screenshots/confused.png]] **Confused:** The incoming clock is much faster or slower than makes sense for the Sync type. Like getting 100 clock per second when the Sync is supposed to be eighth notes. That would be 3,000BPM - which isn't likely!
 
 # Sequence
 
@@ -106,6 +109,8 @@ The Sequence is set with these fields:
 
 On the Pulsar-23, you can connect the "S" output to the "LRST" input, which will make the Loop Recorders cycle at the meter and measures set on the Pulsar Buddy. This is the _raison d'etre_ of the Pulsar Buddy! Be warned: The Pulsar-23's Loop Recorder is maximally only 128 Pulsar-23 clocks (or 4 measures of 4/4). If you set the Pulsar Buddy sequence to be longer than that... well, things will be interesting!
 
+**Note:** Changes to the Sequence settings are queued and happen at the start of the next measure.
+
 # Tuplet
 
 The tuplet section controls the other two outputs:
@@ -122,15 +127,21 @@ The Tuplet is set with these fields:
 
 [[https://github.com/mzero/pulsar-buddy/blob/master/wiki-images/screenshots/select-tuplet.png]] - This compound selection will let you select common tuplets easily: 3:2 - 2:3 - 4:3 - 5:4 - 7:4 - 7:6
 
+**Note:** Changes to the Tuplet settings are queued and happen at the start of the next measure.
+
 # Memory
 
-The Pulsar Buddy has four memory slots, each holding Sequence and Tuplet settings.
+The current settings - Sync, Sequence, and Tuplet are always persisted so that if you turn off the Pulsar Buddy (or someone trips over your power cord), it'll come right back when you turn it back on.
+
+In addition, the Pulsar Buddy has four memory slots, each holding the Sequence and Tuplet settings, so that you can switch between rhythms easily while playing.
+
+## Loading
 
 [[https://github.com/mzero/pulsar-buddy/blob/master/wiki-images/screenshots/memory-load.png]]
 
-Selecting the Memory field will then let you scroll between the four memories. In this mode, the display will show you the contents of the selected memory - but it won't be playing. If you want to selected it, you must click the knob. If you don't, just pause, and the selection will time out.
+Selecting the Memory field will then let you scroll between the four memories. In this mode, the display will show you the contents of the selected memory - but it won't be playing. If you want to load one, you must click the knob while it is showing. If you don't, just pause, and the selection will time out.
 
-When you select a memory, it is queued and changes on the next measure boundary, so everything stays in sync. You'll see the "queued" markes, small triangles along the top, that indicated a pending change:
+When you select a memory, it is queued and changes on the next measure boundary, so everything stays in sync. You'll see the "queued" markers, small triangles along the top, that indicated a pending change:
 
 [[https://github.com/mzero/pulsar-buddy/blob/master/wiki-images/screenshots/pending-change.png]]
 
@@ -146,34 +157,31 @@ To save, scroll to the Memory section, and "long-click":
 
 Only one dot will display. You can scroll to pick which memory to save it in, and then click. As always, if you just pause, it'll all time out and cancel.
 
-## Persistence
-
-The current settings - Sync, Sequence, and Tuplet are always persisted so that if you turn off the Pulsar Buddy, it'll come right back when you turn it back on.
 
 # Configuration
 
-You probably won't ever need these configuration options, and certainly never while you're playing. But, there are some tunable options. Note: These are likely to change from build to build.
+You probably won't ever need these configuration options, and certainly never while you're playing. But there are some tunable options here. This is also how you see what version firmware the unit is running.
 
 To get the configuration screen, hold the knob down while you power on the unit, until you see:
 
 <img src="https://github.com/mzero/pulsar-buddy/blob/master/wiki-images/screenshots/configuration.png" width="280"> _— 2x, cause the text is small_
 
-The knob will scroll around the various options. Clicking the knob while on an option toggles it on or off.
+The knob will scroll around the various options. Clicking the knob while on an option toggles it on (`+`) or off (`-`).
 
 * Line 1
   * `←` - saves the configuration changes and restarts
 
 * Line 2 - Options
-  * `extBPM` - extended BPM sync range: Normally Pulsar Buddy will sync only in the range 30 to 300 BPM. Enabling this (`+`) will allow it to track from 10 to 900 BPM. Downside is that Pulsar Buddy will generally not ever be "confused", alerting you to a bad setting. The clock tracking jitters more outside the default range, not that you're likely to be able to hear it.
+  * `extBPM` - extended BPM sync range: Normally Pulsar Buddy will sync only in the range 30 to 300 BPM. Enabling this (`+`) will allow it to track from 10 to 900 BPM. Downside is that Pulsar Buddy will generally not ever be "confused", alerting you to a bad setting. The clock tracking jitters more outside the default range, not that you're likely to be able to hear it at those extreme BPMs.
 
 * Line 3 - Screen
   * `dim` - causes the screen to always be dimmer, rather than turning bright as you use it
-  * `saver` - enables the screen saver. If you disable it (`-`), don't leave the Pulsar Buddy on 24 hours a day - the OLED will eventually grow dimmer over a few thousand hours of continuous display.
+  * `saver` - enables the screen saver. If you disable it (`-`), don't leave the Pulsar Buddy on 24 hours a day - the OLED will eventually fade over a few thousand hours of continuous display.
 
 * Line 4 - Debugging - **Leave these off (`-`), unless you are working on the code.**
-  * `wait` - wait for the serial line, over USB, to the Arduino IDE, while starting. This ensures you see all the debugging messages. If you turn this on, it won't fully start unless you have the USB connected to a computer and the IDE is running.
-  * `f` - write messages about Flash message
+  * `wait` - wait for the serial line, over USB, to the Arduino IDE, while starting. This ensures you see all the debugging messages. If you turn this on, the unit won't fully start unless you have the USB connected to a computer and the IDE is running.
+  * `f` - write messages about flash storage
   * `t` - write messages about timers
-  * `p` - plot the clock state variables, using the IDE's plot ability
+  * `p` - plot the clock state variables, using the IDE's plot facility
 
 If you make changes, be sure to click on `←` on line 1 to save and restart. If you want to abandon your changes, just power cycle the unit.
