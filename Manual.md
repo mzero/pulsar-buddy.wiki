@@ -1,4 +1,4 @@
-_This manual documents version 103 of the software._
+_This manual documents versions 103 & 104 of the software.  They are the same except as noted in the Configuration section._
 
 # Connections
 
@@ -164,7 +164,7 @@ You probably won't ever need these configuration options, and certainly never wh
 
 To get the configuration screen, hold the knob down while you power on the unit, until you see:
 
-<img src="https://github.com/mzero/pulsar-buddy/blob/master/wiki-images/screenshots/configuration.png" width="280"> _— 2x, cause the text is small_
+<img src="https://github.com/mzero/pulsar-buddy/blob/master/wiki-images/screenshots/configuration.png" width="280"> _— 2x, cause the text is small; In v104 the layout is slightly different._
 
 The knob will scroll around the various options. Clicking the knob while on an option toggles it on (`+`) or off (`-`).
 
@@ -185,3 +185,13 @@ The knob will scroll around the various options. Clicking the knob while on an o
   * `p` - plot the clock state variables, using the IDE's plot facility
 
 If you make changes, be sure to click on `←` on line 1 to save and restart. If you want to abandon your changes, just power cycle the unit.
+
+## v104 Additions
+
+On line 4, `wait` has been shortened to just `w`, and a new button, `hw` was added to the end of the line. Clicking on `hw` enters the hardware test routine.
+
+### Hardware Test
+
+The display shows an image of the trigger pins & jacks, in and out. Twisting the knob will turn on and off the four trigger outputs in various patterns, some static, and some at 120bpm... just try it and see.  The trigger inputs are monitored, and displayed on the screen at all times.
+
+See [Kit Assembly](https://github.com/mzero/pulsar-buddy/wiki/Kit) for the testing procedure.
