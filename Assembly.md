@@ -1,0 +1,80 @@
+# Assembly
+
+This is the sequence I use to build the unit. Because of the way that the components are laid out, I found this order to be easiest. There are five sections of soldering, and then mechanical assembly. Follow the order in the table from top to bottom. If you got your unit as a kit, then the parts have been bagged by section.
+
+## Step 1
+
+| Qty | Device | Value | PCB Side | PCB Label |
+| :--: | :--: | :--: | :--: | :-- | 
+| 1 pair | pin header | 1x12, 1x16 | bottom |
+| 4 | resistor | 10kΩ | bottom | R9, R10, R11, R12 |
+| 3 | diode | 1N4004 | bottom | D7, D8, D9 |
+| 2 | resistor | 10kΩ | top | R13, R14 |
+
+Be sure these male pin headers are the short ones, on the bottom, and in the correct set of holes. The short side pins should poke through the PCB to the top side, and be just inside the white outline. Refer to the photo - if you solder them in the wrong way, unsoldering them is a bear!
+
+Getting the pin headers flat against the PCB can be fiddly. Try tacking on pin one end with just a little solder, then heating it again while pressing the middle of the header snug. Careful not to touch the pin being heated!
+
+Double check the orientation of the diodes: Two go one way, one the other.
+
+If you got the kit, the diodes are in the anti-static bag, with the other semiconductors.
+
+## Step 2
+
+| Qty | Device | Value | PCB Side | PCB Label |
+| :--: | :--: | :--: | :--: | :-- |
+| 1 pair | pin header | 1x12, 1x16 | top | |
+| 2 | resistor | 100kΩ | top | R17, R18 |
+| 6 | resistor | 1kΩ | top | R1, R2, R3, R4, R15, R16 |
+| 2 | LED | red | top | LED symbol w/R |
+| 2 | LED | green | top | LED symbol w/G |
+| 1 | pin header | 1x2 | top | LED Power |
+| 1 | shunt | 2 pin | | |
+| 1 | capacitor | 330nF | top | C1A |
+
+These male pin headers are the longer ones. This time the _long_ side goes through the PCB from the top to the bottom, leaving just the short pins up on top. These pins will be closer to the top of the edge of the board than the previous ones.
+
+Double check that you've go the LEDs inserted in the correct orientation: The flat edge should line up with the flat edge printed on the PCB. Try to get the LEDs snug up against the board.
+
+If you always want the LEDs lit, then you can just solder a small wire across the LED Power pads. Otherwise use the 1x2 header, and then after it is soldered, put the shunt on it.
+
+## Step 3
+
+| Qty | Device | Value | PCB Side | PCB Label |
+| :--: | :--: | :--: | :--: | :-- |
+| 4 | resistor | 2.2kΩ | top | R5, R6, R7, R8 |
+| 2 | resistor | 33kΩ | top | R19, R20 |
+| 6 | diode | SD101A | top | D1, D2, D3, D4, D5, D6 |
+| 1 | capacitor | 100nF | top | C2A |
+
+Double check the orientation of the diodes: Some go one way, some the other.
+
+If you got the kit, the diodes are in the anti-static bag, with the other semiconductors.
+
+## Step 4
+
+| Qty | Device | Value | PCB Side | PCB Label |
+| :--: | :--: | :--: | :--: | :-- |
+| 6 | transistor | 2N2222, NPN | top | T1, T2, T3, T4, T5, T6 |
+| 1 | linear regulator | 78M33 | bottom | |
+| 1 | PTC fuse | | bottom | | |
+| 1 | encoder | | top | | | 
+| 1 | DC power jack | 5.5mm od, 2.1mm id | bottom | |
+
+If you got the kit, the transistors and linear regulator are in the anti-static bag, with the other semiconductors.
+
+Double check the transistor orientations: some go one way, some the other. Try to solder them as close to the board as they will naturally go.
+
+Bend the leads of the linear regulator to about 60°. You don't want the device to lie flat on the PCB - but instead be at angle so there is air flow around it. See photos.
+
+The washer and nut on the encoder shaft should be removed, and are unused in the build.
+
+## Test 1
+
+You can now power up the board with any 12V, center positive power supply you have around.
+
+Use a multimeter and test the following:
+
+* There is an unfilled capacitor symbol on the back, C1B. It should have about 11.5V across its pads.
+* There is an unfilled capacitor symbol on the back, C2B. It should have about 3.3V across its pads.
+
