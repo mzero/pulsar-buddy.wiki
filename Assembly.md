@@ -15,6 +15,8 @@ Be sure these male pin headers are the short ones, on the bottom, and in the cor
 
 Getting the pin headers flat against the PCB can be fiddly. Try tacking on pin one end with just a little solder, then heating it again while pressing the middle of the header snug. Careful not to touch the pin being heated!
 
+Try to keep all the bottom side resistors and diodes flat against the PCB - they need to clear the compute board which will be below them.
+
 Double check the orientation of the diodes: Two go one way, one the other.
 
 If you got the kit, the diodes are in the anti-static bag, with the other semiconductors.
@@ -77,4 +79,42 @@ Use a multimeter and test the following:
 
 * There is an unfilled capacitor symbol on the back, C1B. It should have about 11.5V across its pads.
 * There is an unfilled capacitor symbol on the back, C2B. It should have about 3.3V across its pads.
+
+Those capacitors will remain unused. They are there for use with a different power regulator.
+
+Power off the board and keep going...
+
+## Step 5
+
+| Qty | Device | Value | PCB Side |
+| :--: | :--: | :--: | :--: |
+| 1 pair | pin header sockets | 1x12, 1x16 | bottom |
+| 1 | compute | Feather M0 | bottom |
+| 1 | display | Feather OLED | top |
+
+Mate the header sockets to the pins on the bottom of the board (the first set you soldered). Place the Feather M0 board, upside down, on them. There should be plenty of clearance between the board and the components mounted on the bottom side under it.
+
+Solder tack two opposite corners. Check that the whole assembly is snug and level. Then solder all pins.
+
+Flip the board over and place the OLED on the short header pins. Leave the protector on the OLED - to protect against flux and solder bits. These are the second set of pin headers you soldered. Besure all the component leads under the board have been trimmed nice and close, so that nothing is touching the underside of the OLED board.
+
+Solder tack two opposite corners. Check that the whole assembly is snug and level. Then solder all pins.
+
+## Test 2
+
+Power up the board again.  You should, after a few seconds, see the Pulsar Buddy display!
+
+Test the trigger pins as follows:
+
+1. Press and hold the encoder down, and click the RESET button on the OLED board. The configuration display should come up. Let go of the encoder.
+2. Twist the encoder until the `hw` at the end of the 4th row highlights. Click the encoder to enter the hardware test mode.
+3. Using a multimeter, verify that every output pad (T, B, M, S) is less than 100mV. You can use the big ground pad on the middle top edge for reference.
+4. Twist the encoder one click clockwise, which will turn on the first trigger (T). Verify that it is about 9.8V or so. Verify the corresponding LED is lit.
+5. Twist the encoder more clicks, and check the other pads as well.
+6. Twist the encoder one more click, and all the pads should be on. Verify that they are all less than 11V.
+7. Twist the encoder one more click, and the first trigger will cycle at about 2Hz. If your multimeter can test frequency, it should be within 2%. Its okay if it isn't spot on.
+8. With the first trigger cycling, use a wire to connect it (T) to trigger input C. The display should show that C is reading the same cycle.
+9. Do the same with input O.
+10. Twist the encoder all the way and enjoy the chaser lights.
+11. Power off the unit.
 
