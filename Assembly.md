@@ -2,7 +2,18 @@
 
 This is the sequence I use to build the unit. Because of the way that the components are laid out, I found this order to be easiest. There are five sections of soldering, and then mechanical assembly. Follow the order in the table from top to bottom. If you got your unit as a kit, then the parts have been bagged by section.
 
+### General Notes
+
+Images show the components placed in each step, on the side they are placed. Of course, they are soldered from the other side.
+
+Components should be snug against the board, and the leads on the other side trimmed tight after soldering. This is especially important for the components placed in step 1, which will eventually be covered by the compute and display boards.
+
+The board has large ground areas, which makes soldering component leads that connect to ground a little more difficult. I use a higher soldering iron temperature for these. They are called out in the images with red arrows.
+
 ## Step 1
+
+[[https://github.com/mzero/pulsar-buddy/blob/master/wiki-images/assembly/step 1 bottom.jpg]]
+[[https://github.com/mzero/pulsar-buddy/blob/master/wiki-images/assembly/step 1 top.jpg]]
 
 | Qty | Device | Value | PCB Side | PCB Label |
 | :--: | :--: | :--: | :--: | :-- | 
@@ -23,6 +34,8 @@ If you got the kit, the diodes are in the anti-static bag, with the other semico
 
 ## Step 2
 
+[[https://github.com/mzero/pulsar-buddy/blob/master/wiki-images/assembly/step 2 top.jpg]]
+
 | Qty | Device | Value | PCB Side | PCB Label |
 | :--: | :--: | :--: | :--: | :-- |
 | 1 pair | pin header | 1x12, 1x16 | top | |
@@ -38,9 +51,11 @@ These male pin headers are the longer ones. This time the _long_ side goes throu
 
 Double check that you've go the LEDs inserted in the correct orientation: The flat edge should line up with the flat edge printed on the PCB. Try to get the LEDs snug up against the board.
 
-If you always want the LEDs lit, then you can just solder a small wire across the LED Power pads. Otherwise use the 1x2 header, and then after it is soldered, put the shunt on it.
+If you always want the LEDs lit, then you can just solder a small wire across the LED Power pads. Otherwise use the 1x2 header. Short side goes in the board.  Holding this will burn your fingers, so stick the long pins in a cork, and use the cork to hold it the board as you solder the first pin. After it is soldered, put the shunt on it. 
 
 ## Step 3
+
+[[https://github.com/mzero/pulsar-buddy/blob/master/wiki-images/assembly/step 3 top.jpg]]
 
 | Qty | Device | Value | PCB Side | PCB Label |
 | :--: | :--: | :--: | :--: | :-- |
@@ -55,6 +70,10 @@ If you got the kit, the diodes are in the anti-static bag, with the other semico
 
 ## Step 4
 
+[[https://github.com/mzero/pulsar-buddy/blob/master/wiki-images/assembly/step 4 top.jpg]]
+[[https://github.com/mzero/pulsar-buddy/blob/master/wiki-images/assembly/step 4 bottom.jpg]]
+[[https://github.com/mzero/pulsar-buddy/blob/master/wiki-images/assembly/step 4 side.jpg]]
+
 | Qty | Device | Value | PCB Side | PCB Label |
 | :--: | :--: | :--: | :--: | :-- |
 | 6 | transistor | 2N2222, NPN | top | T1, T2, T3, T4, T5, T6 |
@@ -67,7 +86,7 @@ If you got the kit, the transistors and linear regulator are in the anti-static 
 
 Double check the transistor orientations: some go one way, some the other. Try to solder them as close to the board as they will naturally go.
 
-Bend the leads of the linear regulator to about 60°. You don't want the device to lie flat on the PCB - but instead be at angle so there is air flow around it. See photos.
+Bend the leads of the linear regulator to about 60°. You don't want the device to lie flat on the PCB - but instead be at angle so there is air flow around it. See photos. The two power rail leads, pointed to by the purple arrows, are harder to solder because the device dissipates heat. I do these on a higher soldering iron setting, like the grounds.
 
 The washer and nut on the encoder shaft should be removed, and are unused in the build.
 
@@ -80,11 +99,14 @@ Use a multimeter and test the following:
 * There is an unfilled capacitor symbol on the back, C1B. It should have about 11.5V across its pads.
 * There is an unfilled capacitor symbol on the back, C2B. It should have about 3.3V across its pads.
 
-Those capacitors will remain unused. They are there for use with a different power regulator.
+Those capacitor pads will remain unpopulated. They are there for use with a different power regulator.
 
 Power off the board and keep going...
 
 ## Step 5
+
+[[https://github.com/mzero/pulsar-buddy/blob/master/wiki-images/assembly/step 5 bottom.jpg]]
+[[https://github.com/mzero/pulsar-buddy/blob/master/wiki-images/assembly/step 5 top.jpg]]
 
 | Qty | Device | Value | PCB Side |
 | :--: | :--: | :--: | :--: |
