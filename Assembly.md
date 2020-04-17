@@ -143,7 +143,7 @@ Test the trigger pins as follows:
 ## Step 6
 
 | Qty | Device | Value |
-| :--: | :--: | :--: | :--: |
+| :--: | :--: | :--: |
 | 1 | banana jack | black |
 | 6 | banana jack | red |
 | 6 | machine screw & nut | M3 x 16mm, truss head |
