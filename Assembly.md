@@ -140,3 +140,31 @@ Test the trigger pins as follows:
 10. Twist the encoder all the way and enjoy the chaser lights.
 11. Power off the unit.
 
+## Step 6
+
+| Qty | Device | Value |
+| :--: | :--: | :--: | :--: |
+| 1 | banana jack | black |
+| 6 | banana jack | red |
+| 6 | machine screw & nut | M3 x 16mm, truss head |
+| 6 | standoff | 2.5mm x 12mm, FF |
+| 4 | standoff | 2.5mm x 8mm, FM |
+| 1 | plate | clear acrylic, laser cut |
+| 6 | screw | 2.5mm, nylon |
+| 1 | encoder knob | |
+| 6 | screw | 2.5mm, nylon |
+
+The banana jacks mount by removing the nut, solder lug, and spacer ring. The jack is placed through the PCB from the top, and the nut tightened up on the bottom. Hand tighten, using a 3/8" hex socket. The black jack is for the ground connection. I leave the spacer rings on the two inputs in the back just because I like it that way.
+
+The machine screws become the alligator clip pins. Place the screw up from the bottom, and the nut from the top. Hand tighten, using a 5.5mm hex socket. The screws are smidge small for the holes, so I take some care to make them close to centered... but don't sweat it. There are no washers because these won't really take much stress, and I like the look of the copper rings showing around the nuts.
+
+The long standoffs support the board from the bottom at the six points around the edge of the PCB. The two on the left edge (with the input pins) are secured with two of the nylon screws from the top of the PCB. The other four are secured with the 8mm male/female spacers, again from the top of the PCB.
+
+The acrylic plate rests on top of the four 8mm standoffs. Be sure to remove the protective plastic on the OLED board display first - you won't have access to it after you put on the plate. Peal the paper off both sides of the plate, and position it so the encoder goes through the hole. It only fits one way. Screw it down to the standoffs with 4 more of the nylon screws.
+
+Lastly, press the encoder knob on.
+
+**You're done!**
+
+The remaining 6 nylon screws are for the bottom of the bottom standoffs when you mount this in the bamboo enclosure... or your own.
+
