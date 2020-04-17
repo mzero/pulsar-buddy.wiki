@@ -160,7 +160,11 @@ The machine screws become the alligator clip pins. Place the screw up from the b
 
 The long standoffs support the board from the bottom at the six points around the edge of the PCB. The two on the left edge (with the input pins) are secured with two of the nylon screws from the top of the PCB. The other four are secured with the 8mm male/female spacers, again from the top of the PCB.
 
-The acrylic plate rests on top of the four 8mm standoffs. Be sure to remove the protective plastic on the OLED board display first - you won't have access to it after you put on the plate. Peal the paper off both sides of the plate, and position it so the encoder goes through the hole. It only fits one way. Screw it down to the standoffs with 4 more of the nylon screws.
+The acrylic plate rests on top of the four 8mm standoffs. Be sure to remove the protective plastic on the OLED board display first - you won't have access to it after you put on the plate. Peal the paper off both sides of the plate, and position it so the encoder goes through the hole. It only fits one way. 
+
+Before you screw the plate down, hold it in place, and look at the unit from the side. If the transistors touch the plate, or are too tall and keep the plate from resting on all four standoffs at once... you'll need to bend the transistors to "lay back" at about a 45° angle. There is space in the layout for this to work comfortably.
+
+Screw the plate down to the standoffs with 4 more of the nylon screws.
 
 Lastly, press the encoder knob on.
 
