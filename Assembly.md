@@ -1,6 +1,6 @@
 # Assembly
 
-This is the sequence I use to build the unit. Because of the way that the components are laid out, I found this order to be easiest. There are five sections of soldering, and then mechanical assembly. Follow the order in the table from top to bottom. If you got your unit as a kit, then the parts have been bagged by section.
+This is the sequence I use to build the unit. Because of the way that the components are laid out, I found this order to be easiest. There are five sections of soldering, and then mechanical assembly. Follow the order in the table in each section from top to bottom. If you got your unit as a kit, then the parts have been bagged by section.
 
 ### General Notes
 
@@ -24,7 +24,7 @@ The board has large ground areas, which makes soldering component leads that con
 
 Be sure these male pin headers are the short ones, on the bottom, and in the correct set of holes. The short side pins should poke through the PCB to the top side, and be just inside the white outline. Refer to the photo - if you solder them in the wrong way, unsoldering them is a bear!
 
-Getting the pin headers flat against the PCB can be fiddly. Try tacking on pin one end with just a little solder, then heating it again while pressing the middle of the header snug. Careful not to touch the pin being heated!
+Getting the pin headers flat against the PCB can be fiddly. Try tacking one pin at one end with just a little solder, then heating it again while pressing the middle of the header snug. Careful not to touch the pin being heated!
 
 Try to keep all the bottom side resistors and diodes flat against the PCB - they need to clear the compute board which will be below them.
 
@@ -51,7 +51,9 @@ These male pin headers are the longer ones. This time the _long_ side goes throu
 
 Double check that you've go the LEDs inserted in the correct orientation: The flat edge should line up with the flat edge printed on the PCB. Try to get the LEDs snug up against the board.
 
-If you always want the LEDs lit, then you can just solder a small wire across the LED Power pads. Otherwise use the 1x2 header. Short side goes in the board.  Holding this will burn your fingers, so stick the long pins in a cork, and use the cork to hold it the board as you solder the first pin. After it is soldered, put the shunt on it. 
+If you always want the LEDs lit, then you can just solder a small wire across the LED Power pads. This is much easier than soldering the header.
+
+Otherwise solder the 1x2 header. Short side goes in the board.  Holding this will burn your fingers, so stick the long pins in a cork, and use the cork to hold it to the board as you solder the first pin. After it is soldered, put the shunt on it. 
 
 ## Step 3
 
@@ -77,20 +79,26 @@ If you got the kit, the diodes are in the anti-static bag, with the other semico
 | Qty | Device | Value | PCB Side | PCB Label |
 | :--: | :--: | :--: | :--: | :-- |
 | 6 | transistor | 2N2222, NPN | top | T1, T2, T3, T4, T5, T6 |
-| 1 | linear regulator | 78M33 | bottom | |
 | 1 | PTC fuse | | bottom | | |
 | 1 | encoder | | top | | | 
+| 1 | linear regulator | 78M33 | bottom | |
 | 1 | DC power jack | 5.5mm od, 2.1mm id | bottom | |
 
 If you got the kit, the transistors and linear regulator are in the anti-static bag, with the other semiconductors.
 
 Double check the transistor orientations: some go one way, some the other. Try to solder them as close to the board as they will naturally go.
 
+The washer and nut on the encoder shaft are not used in the build. Remove them if they are one the shaft. Make sure the encoder is flat up against the PCB when you solder it.
+
 Bend the leads of the linear regulator to about 60°. You don't want the device to lie flat on the PCB - but instead be at angle so there is air flow around it. See photos. The two power rail leads, pointed to by the purple arrows, are harder to solder because the device dissipates heat. I do these on a higher soldering iron setting, like the grounds.
 
-The washer and nut on the encoder shaft should be removed, and are unused in the build.
-
 ## Test 1
+
+Check for shorts to ground with a multimeter. You can use the big ground ring as one point and make sure:
+
+* None of the other big rings or small rings are shorted to ground.
+* For each of the 6 diodes, D1 ~ D6 from step 3, one side should be shorted to ground, the other not.
+* For each of the 6 transistors, T1 ~ T6 from step 4, one of the three legs should be shorted to ground, the others not.
 
 You can now power up the board with any 12V, center positive power supply you have around.
 
@@ -116,7 +124,7 @@ Power off the board and keep going...
 
 Mate the header sockets to the pins on the bottom of the board (the first set you soldered). Place the Feather M0 board, upside down, on them. There should be plenty of clearance between the board and the components mounted on the bottom side under it.
 
-Solder tack two opposite corners. Check that the whole assembly is snug and level. Then solder all pins.
+Solder tack two opposite corners. Check that the whole assembly is snug and level. Then solder all pins. The ground pins are marked in the image, but these probably don't need a higher solder iron temperature.
 
 Flip the board over and place the OLED on the short header pins. Leave the protector on the OLED - to protect against flux and solder bits. These are the second set of pin headers you soldered. Besure all the component leads under the board have been trimmed nice and close, so that nothing is touching the underside of the OLED board.
 
@@ -158,11 +166,11 @@ The banana jacks mount by removing the nut, solder lug, and spacer ring. The jac
 
 The machine screws become the alligator clip pins. Place the screw up from the bottom, and the nut from the top. Hand tighten, using a 5.5mm hex socket. The screws are smidge small for the holes, so I take some care to make them close to centered... but don't sweat it. There are no washers because these won't really take much stress, and I like the look of the copper rings showing around the nuts.
 
-The long standoffs support the board from the bottom at the six points around the edge of the PCB. The two on the left edge (with the input pins) are secured with two of the nylon screws from the top of the PCB. The other four are secured with the 8mm male/female spacers, again from the top of the PCB.
+The long standoffs support the board from the bottom at the six points around the edge of the PCB. The two on the left edge (with the input pins) are secured with two of the nylon screws from the top of the PCB. The other four are secured with the 8mm male/female spacers, again from the top of the PCB. Stand the board on a flat surface and look to be sure everything hanging down from the board is clear.
 
-The acrylic plate rests on top of the four 8mm standoffs. Be sure to remove the protective plastic on the OLED board display first - you won't have access to it after you put on the plate. Peal the paper off both sides of the plate, and position it so the encoder goes through the hole. It only fits one way. 
+The acrylic plate rests on top of the four 8mm standoffs. Before you screw the plate on, hold it in place, and look at the unit from the side. If the transistors touch the plate and keep the plate from resting on all four standoffs at once... you'll need to bend the transistors to "lay back" at about a 45° angle. There is space in the layout for this to work comfortably.
 
-Before you screw the plate down, hold it in place, and look at the unit from the side. If the transistors touch the plate, or are too tall and keep the plate from resting on all four standoffs at once... you'll need to bend the transistors to "lay back" at about a 45° angle. There is space in the layout for this to work comfortably.
+Be sure to remove the protective plastic on the OLED board display before attaching the plate. - you won't have access to it after you put on the plate. Peel the paper off both sides of the plate, and position it so the encoder goes through the hole. It only fits one way. 
 
 Screw the plate down to the standoffs with 4 more of the nylon screws.
 
