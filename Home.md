@@ -19,10 +19,12 @@ Full feature walk through of the first prototype: [Video on YouTube](https://you
 Quick "it works!" video of the rev. B (almost production) board: [Video on YouTube](https://youtu.be/h2fgwCXKPdM)
 
 
-## Status: End of March, 2020
+## Status: Mid May, 2020
 
-The rev. C boards are back, assembled and working. The box has been all sorted out,
-and back from cutting, and assembled, too.
+The rev. C boards work and I've been making them for people. If you want to DIY a through hole kit, this is the board to make, files in the repo. Box and acrylic plate also all good, and also in repo for cutting.
+
+I've done a rev. D board with most components surface mount (LEDs still the nice through hole ones!). Out for prototype build. If it is good, I'll be producing ~100 units this summer.  See the [Build](https://github.com/mzero/pulsar-buddy/wiki/Build) page.
+
 
 [[https://github.com/mzero/pulsar-buddy/blob/master/wiki-images/rev%20B%20board.jpg|alt=rev. B board]]
 [[https://github.com/mzero/pulsar-buddy/blob/master/wiki-images/box1.jpg|alt=box]]
