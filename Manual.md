@@ -1,4 +1,4 @@
-_This manual documents versions 103 & 104 of the software.  They are the same except as noted in the Configuration section._
+_This manual documents versions 103, 104, & 105 of the software.  They are the same except as noted in the Configuration section._
 
 # Connections
 
