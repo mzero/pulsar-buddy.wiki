@@ -47,7 +47,7 @@ If you got the kit, the diodes are in the anti-static bag, with the other semico
 | 1 | shunt | 2 pin | | |
 | 1 | capacitor | 330nF | top | C1A |
 
-These male pin headers are the longer ones. This time the _long_ side goes through the PCB from the top to the bottom, leaving just the short pins up on top. These pins will be closer to the top of the edge of the board than the previous ones.
+These male pin headers are the longer ones. This time the _long_ side goes through the PCB from the top to the bottom, leaving just the short pins up on top. These pins will be closer to the top of the edge of the board than the previous ones, and offset from the silkscreened board outline on the top of the PCB.
 
 Double check that you've go the LEDs inserted in the correct orientation: The flat edge should line up with the flat edge printed on the PCB. Try to get the LEDs snug up against the board.
 
@@ -128,6 +128,8 @@ Solder tack two opposite corners. Check that the whole assembly is snug and leve
 
 Flip the board over and place the OLED on the short header pins. Leave the protector on the OLED - to protect against flux and solder bits. These are the second set of pin headers you soldered. Besure all the component leads under the board have been trimmed nice and close, so that nothing is touching the underside of the OLED board.
 
+**Note:** The OLED board is going to sit offset from the board outline silk screened under it.
+
 Solder tack two opposite corners. Check that the whole assembly is snug and level. Then solder all pins.
 
 ## Test 2
@@ -180,3 +182,14 @@ Lastly, press the encoder knob on.
 
 The remaining 6 nylon screws are for the bottom of the bottom standoffs when you mount this in the bamboo enclosure... or your own.
 
+## Bamboo Case
+
+Before you take the paper off the bamboo cases, watch this short video of me assembling the box:
+[Box Assembly Silent Movie](https://youtu.be/FVY5yzSbktM)
+
+The paper covers the inside surfaces. Refer to the video and the pictures below for the orientation of each piece. The only one to be careful with is the plate with the two orbs etched in it.
+
+I just use ordinary wood glue applied with a brush. You can use lots of water to clean it up - it doesn't take much glue and it will all dry easily. I use rubber bands to "clamp" it... just be sure to take them off after two or three hours, then let the whole thing dry for 12 or more hours before screwing in the electronics (your glue may give other timings).
+ 
+[[https://github.com/mzero/pulsar-buddy/blob/master/wiki-images/box1.jpg|alt=box]]
+[[https://github.com/mzero/pulsar-buddy/blob/master/wiki-images/box2.jpg|alt=box]]
