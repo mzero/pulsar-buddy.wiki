@@ -2,6 +2,8 @@
 
 These are the board with all through-hole components.
 
+This is the sequence I use to build the unit. Because of the way that the components are laid out, I found this order to be easiest. There are five sections of soldering, and then mechanical assembly. Follow the order in the table in each section from top to bottom. If you got your unit as a kit, then the parts have been bagged by section.
+
 ### General Notes
 
 Images show the components placed in each step, on the side they are placed. Of course, they are soldered from the other side.
