@@ -6,7 +6,7 @@ These are the board with mostly surface mount components, already soldered on. Y
 
 Be sure that all components are snug against the board when you are soldering them. I often tack one lead with tiny amount of solder and check that I've got a part snug before soldering fully.
 
-The board has large ground areas, which makes soldering component leads that connect to ground a little more difficult. I use a higher soldering iron temperature for these. They are called out in the images with red arrows.
+The board has large ground areas, which makes soldering component leads that connect to ground a little more difficult. I add a tiny bit of extra flux and use a higher soldering iron temperature for these. They are called out in the images with red arrows.
 
 ## The Parts
 [[https://github.com/mzero/pulsar-buddy/blob/master/wiki-images/assembly/E step 1 top.jpg]]
