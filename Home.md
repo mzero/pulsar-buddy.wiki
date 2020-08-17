@@ -19,12 +19,13 @@ Full feature walk through of the first prototype: [Video on YouTube](https://you
 Quick "it works!" video of the rev. B (almost production) board: [Video on YouTube](https://youtu.be/h2fgwCXKPdM)
 
 
-## Status: Mid May, 2020
+## Status: Summer, 2020
 
-The rev. C boards work and I've been making them for people. If you want to DIY a through hole kit, this is the board to make, files in the repo. Box and acrylic plate also all good, and also in repo for cutting.
+The SMT version of the boards is done, and been through two rounds of fab, and are now available. As always, the hardware files are in this repo, along with the earlier through hole version.
 
-I've done a rev. D board with most components surface mount (LEDs still the nice through hole ones!). Out for prototype build. If it is good, I'll be producing ~100 units this summer.  See the [Builds](https://github.com/mzero/pulsar-buddy/wiki/Builds) page.
+If you want to buy kits or fully assembled units from me, visit: https://show.electric.kitchen/
 
+There has been a new update to the firmware, [v.106](https://github.com/mzero/pulsar-buddy/releases/tag/v106) which now allows you to control the pulse width of the trigger outputs.
 
 [[https://github.com/mzero/pulsar-buddy/blob/master/wiki-images/rev%20B%20board.jpg|alt=rev. B board]]
 [[https://github.com/mzero/pulsar-buddy/blob/master/wiki-images/box1.jpg|alt=box]]
