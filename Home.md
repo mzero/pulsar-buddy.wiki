@@ -23,7 +23,7 @@ Quick "it works!" video of the rev. B (almost production) board: [Video on YouTu
 
 The SMT version of the boards is done, and been through two rounds of fab, and are now available. As always, the hardware files are in this repo, along with the earlier through hole version.
 
-If you want to buy kits or fully assembled units from me, visit: https://show.electric.kitchen/
+If you want to buy kits or fully assembled units from me, visit: https://shop.electric.kitchen/
 
 There has been a new update to the firmware, [v.106](https://github.com/mzero/pulsar-buddy/releases/tag/v106) which now allows you to control the pulse width of the trigger outputs.
 
