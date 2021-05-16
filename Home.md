@@ -8,6 +8,7 @@ modular synths.
 It enables performance in arbitrary meters and polyrhythms.
 * [Features](https://github.com/mzero/pulsar-buddy/wiki/Features) 
 * [Specs](https://github.com/mzero/pulsar-buddy/wiki/Specs)
+* [Quick Start](https://github.com/mzero/pulsar-buddy/wiki/Quick-Start)
 * [Manual](https://github.com/mzero/pulsar-buddy/wiki/Manual)
 
 Pulsar Buddy is both open source and open hardware. [Info on Builds](https://github.com/mzero/pulsar-buddy/wiki/Builds)
