@@ -162,8 +162,53 @@ To save, scroll to the Memory section, and "long-click":
 
 Only one dot will display. You can scroll to pick which memory to save it in, and then click. As always, if you just pause, it'll all time out and cancel.
 
+# Pulse Widths
 
-# Configuration
+On the settings page, (long press on the BPM to get there, click on the return arrow to get back) you can set the pulse lengths generated on each of the four output pins. Rotate the knob to one of the fields under a pin, click to select, and turn to change the width.  There are six settings:
+
+[[https://github.com/mzero/pulsar-buddy/blob/dev/wiki-images/screenshots-108/pulse-widths-a.png]]
+From left to right these are:
+* Fixed short pulse (~2.5ms)
+* 1/4 duty cycle
+* 1/3 duty cycle
+* 1/2 duty cycle
+
+[[https://github.com/mzero/pulsar-buddy/blob/dev/wiki-images/screenshots-108/pulse-widths-b.png]]
+The last two in this image are these options:
+* 1/16th note pulse width
+* 1/32nd note pulse width
+
+# **"O"**: The Other Input Pin
+
+The **O** input provides some optional features. By default these are disabled:
+
+[[https://github.com/mzero/pulsar-buddy/blob/dev/wiki-images/screenshots-108/other-none.png]]
+
+## DIN Sync Start/Stop
+
+The DIN Sync connector includes one or two additional lines that can be used to have the controlling device start, stop, or pause the the Pulsar Buddy.  In theory, pin 1 is start & stop, and pin 4 is restart & stop (see [DIN sync](https://en.wikipedia.org/wiki/DIN_sync)). However, not all devices have both signals, and not all devices implement them to mean the same things.
+
+As there is just one input on Pulsar Buddy, you need to determine if your controlling unit restarts from the top of the pattern on each play, or if it just picks up from where it left off.  There are two settings on Pulsar Buddy for these two:
+
+* Stop / Play from top of pattern:
+  [[https://github.com/mzero/pulsar-buddy/blob/dev/wiki-images/screenshots-108/other-din-playstop.png]]
+
+* Pause / Continue from where stopped:
+  [[https://github.com/mzero/pulsar-buddy/blob/dev/wiki-images/screenshots-108/other-din-playpause.png]]
+
+Usually the first is more useful, but you may need the second if that is the only way you can get your machine to work.
+
+_Note for Elektron users:_ If you use DIN out on the Elktron boxes, they signal pause/continue (by pressing the ▷ button repeatedly), and stop/restart (by pressing ▢ followed by ▷) the same... so there is no way to tell which it the instrument is doing! It is best, if using DIN sync to an Elektron box to use the Stop/Play mode for the O pin, and only stop the Elektron unit with the ▢ button.
+
+## Alignment
+
+A problem with the Pulsar-23's clock system, is that there is no way to resync it except by pressing the small button in the clock module. This makes it difficult to keep other devices, like Pulsar Buddy, in phase when the Pulsar-23 is the controlling clock.
+
+For example
+
+
+
+ # Configuration
 
 You probably won't ever need these configuration options, and certainly never while you're playing. But there are some tunable options here. This is also how you see what version firmware the unit is running.
 
