@@ -256,7 +256,7 @@ When using the tuplet features - if you _also_ want to use the Pulsar-23's clock
 
 The **O** input pin can be used to set alignment. In this mode, a pulse on the pin tells Pulsar Buddy where a larger metrical boundry is. Pulsar Buddy will either slew smoothly if it is close, or jump to align if not.
 
-You can set the the alignment on pulse to be:
+You can set the alignment on pulse to be:
 
 [[https://github.com/mzero/pulsar-buddy/blob/dev108/wiki-images/screenshots/other-align-quarter.png]] - quarter notes
 
