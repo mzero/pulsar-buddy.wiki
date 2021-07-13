@@ -220,7 +220,7 @@ The **O** input provides some optional features. By default these are disabled:
 
 ## DIN Sync Start/Stop
 
-The DIN Sync connector includes one or two additional lines that can be used to have the controlling device start, stop, or pause the the Pulsar Buddy.  In theory, pin 1 is start & stop, and pin 4 is restart & stop (see [DIN sync](https://en.wikipedia.org/wiki/DIN_sync)). However, not all devices have both signals, and not all devices implement them to mean the same things.
+The DIN Sync connector includes one or two additional lines that can be used to have the controlling device start, stop, or pause the Pulsar Buddy.  In theory, pin 1 is start & stop, and pin 4 is restart & stop (see [DIN sync](https://en.wikipedia.org/wiki/DIN_sync)). However, not all devices have both signals, and not all devices implement them to mean the same things.
 
 As there is just one input on Pulsar Buddy, you need to determine if your controlling unit restarts from the top of the pattern on each play, or if it just picks up from where it left off.  There are two settings on Pulsar Buddy for these two:
 
@@ -231,11 +231,11 @@ As there is just one input on Pulsar Buddy, you need to determine if your contro
 
 Usually the first is more useful, but you may need the second if that is the only way you can get your machine to work.
 
-_Note for Elektron users:_ If you use DIN out on the Elktron boxes, they signal pause/continue (by pressing the ▷ button repeatedly), and stop/restart (by pressing ▢ followed by ▷) the same... so there is no way to tell which it the instrument is doing! It is best, if using DIN sync to an Elektron box to use the Stop/Play mode for the O pin, and only stop the Elektron unit with the ▢ button.
+_Note for Elektron users:_ If you use DIN out on the Elektron boxes, they signal pause/continue (by pressing the ▷ button repeatedly), and stop/restart (by pressing ▢ followed by ▷) the same... so there is no way to tell what the instrument is doing! It is best, if using DIN sync to an Elektron box to use the Stop/Play mode for the O pin, and only stop the Elektron unit with the ▢ button.
 
 ## Trigger Sync Start/Stop
 
-You can connect **O** to a trigger source with these modes, and triggers will toggle back and forther between stop/play, or between pause/continue - like similar buttons on a transport control.
+You can connect **O** to a trigger source with these modes, and triggers will toggle back and forth between stop/play, or between pause/continue - like similar buttons on a transport control.
 
 [[https://github.com/mzero/pulsar-buddy/blob/dev/wiki-images/screenshots/other-trigger-playstop.png]] - Stop / Play from top of pattern
 
@@ -250,11 +250,11 @@ For example if you are sync'd to Pulsar-23's clock, which is 1/32nd note pulse, 
 
 One way to handle this is to use 1/4 sync instead, and connect the Pulsar-23's **4** pin to the **C** pin. This works, but means that Pulsar Buddy will be a little more sluggish in responding to clock changes, and of course the problem of alignment will still be present for longer units.
 
-When using Puslar Buddy to just keep the Pulsar-23's Looper/Recorders in time to a none 4/4 meter, alignment doesn't matter: The Looper/Recorders are true loops and have no idea of where "the one" is: It is whereever you start playing it.
+When using Pulsar Buddy to just keep the Pulsar-23's Looper/Recorders in time to some meter, alignment doesn't matter: The Looper/Recorders are true loops and have no idea of where "the one" is: It is wherever you start playing it.
 
 When using the tuplet features - if you _also_ want to use the Pulsar-23's clock pins - then alignment will be a concern (or not, depending on your music!)
 
-The **O** input pin can be use to set alginment. In this mode, a pulse on the pin tells Pulsar Buddy where a larger metrical boundry is. Pulsar Buddy will either slew smoothly if it is close, or jump to align if not.
+The **O** input pin can be used to set alignment. In this mode, a pulse on the pin tells Pulsar Buddy where a larger metrical boundry is. Pulsar Buddy will either slew smoothly if it is close, or jump to align if not.
 
 You can set the the alignment on pulse to be:
 
@@ -266,7 +266,7 @@ You can set the the alignment on pulse to be:
 
 These are useful when **O** is connected to Pulsar-23's **4**, **2**, or **1** pins respectively.  Larger values ensure that all smaller units are aligned, but take longer to align the first time.
 
-Be aware that aligning to a metrical value that _isn't_ a division of your sequence will algin in a musically useful way, but it may not be obvious: If your timing is set to 3 x 5/8.. and you align to 1/4 notes... then since the total sequence length is 15/8, which isn't a mulple of quarter notes, the quarter notes will shift by an 1/8 each time through.
+Be aware that aligning to a metrical value that _isn't_ a division of your sequence will align in a musically useful way, but it may not be obvious: If your timing is set to 3 x 5/8.. and you align to 1/4 notes... then since the total sequence length is 15/8, which isn't a mulple of quarter notes, the quarter notes will shift by an 1/8 each time through.
 
 You can also use the align modes with a pulse from a manual switch, or some other patch. Pulsar Buddy will align when it sees a pulse, and will be happy to ignore **O** if there is no pulse.  This allows one time alignment, or you can purposely let things drift, and align them back only to drift again!
 
